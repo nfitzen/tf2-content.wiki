@@ -25,6 +25,6 @@ There are 2 methods:
 5. Navigate to tf/custom
 6. Extract [nscripts.AllOS.7z][archive-download] to tf/custom
 
-[archive-download]: https://github.com/nfitzen/tf2-content/releases/download/v0.0.2/nscripts.AllOS.exe
+[archive-download]: https://github.com/nfitzen/tf2-content/releases/download/v0.0.2/nscripts.AllOS.7z
 [installer-download]: https://github.com/nfitzen/tf2-content/releases/download/v0.0.2/nscripts-installer.Windows.exe
 [win-custom]: https://is.gd/HnP3ht
