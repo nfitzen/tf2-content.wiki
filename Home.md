@@ -1,4 +1,4 @@
-# Welcome to the tf2-content wiki!
+# Welcome to my TF2 scripts!
 
 | [Download][download] | [Usage][usage] | [Installation][installation]
 | --- | --- | --- |
